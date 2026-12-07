@@ -20,13 +20,13 @@ import sbt.*
 object AppDependencies {
 
   val jsoupVersion = "1.22.2"
-  val bootstrapVersion = "10.7.0"
+  val bootstrapVersion = "10.9.0"
   val scalaTestPlusVersion = "7.0.2"
   val scalaMockVersion = "7.5.5"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %%  "bootstrap-frontend-play-30" % bootstrapVersion,
-    "uk.gov.hmrc" %%  "play-frontend-hmrc-play-30" % "13.16.0",
+    "uk.gov.hmrc" %%  "play-frontend-hmrc-play-30" % "13.18.0",
     "org.webjars" %   "jquery"                     % "4.0.0"
   )
 
