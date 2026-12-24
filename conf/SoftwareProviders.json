@@ -6977,7 +6977,7 @@
     "hearing": true,
     "motor": true,
     "welsh": false,
-    "free": false
+    "free": true
   },
   {
     "name": "0T TinyTax",
@@ -7011,7 +7011,7 @@
     "hearing": true,
     "motor": true,
     "welsh": false,
-    "free": true
+    "free": false
   },
   {
     "name": "100PcMTD",
